@@ -1,0 +1,14 @@
+product       = "myapp"
+product_name  = "My App"
+revision      = 1            # of this package, raised with every change
+app_version   = "v1.4.2"     # your app's own release
+stability     = "unstable"
+capabilities  = ["backup"]
+
+[ingress]
+ports       = [3000]
+health_path = "/api/health"
+
+[postgres.main]              # the app's database
+version = 18
+size    = "10 GB"
