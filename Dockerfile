@@ -3,10 +3,11 @@ WORKDIR /app
 COPY package*.json ./
 RUN npm install --omit=dev
 
-FROM node:24-alpine
+# Node.js only. No npm or shell: your app does not need them, and they bring vulnerabilities.
+FROM gcr.io/distroless/nodejs24-debian13
 WORKDIR /app
 COPY --from=packages /app ./
 COPY src ./src
 USER 1000
 EXPOSE 3000
-CMD ["node", "src/index.ts"]
+CMD ["src/index.ts"]
