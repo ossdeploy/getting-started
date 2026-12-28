@@ -8,7 +8,7 @@ docker compose up --build
 
 Open http://localhost:3000: the number of visits rises when you reload the page.
 
-How to put it online: https://www.ossdeploy.com/public/become-a-maintainer/build-an-app
+How to put it online: https://www.ossdeploy.com/public/join/getting-started
 
 | File | What it is |
 | ---- | ---------- |
