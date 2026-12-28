@@ -6,7 +6,7 @@ A small website for Node.js with a PostgreSQL database, ready to run on [OSS Dep
 docker compose up --build
 ```
 
-Open http://localhost:3000: the number of visits rises when you reload the page.
+Open http://localhost:3000.
 
 How to put it online: https://www.ossdeploy.com/public/join/getting-started
 
